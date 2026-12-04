@@ -1,0 +1,25 @@
+<!doctype html><html lang="en"><head><script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-2871664341936324" crossorigin="anonymous"></script><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Free Unit Converter - Gamalize</title><meta name="description" content="Free unit converter: length, weight and temperature. Convert meters, feet, kilograms, pounds, Celsius and Fahrenheit instantly in your browser."><style>*{box-sizing:border-box}body{margin:0;font-family:system-ui,Segoe UI,Arial,sans-serif;color:#222;background:#fafafa;line-height:1.5}header,main,footer{max-width:720px;margin:0 auto;padding:16px}header a{color:#14505a;text-decoration:none;font-weight:700}label{display:block;margin:12px 0 4px;font-weight:600}input,select{width:100%;padding:10px;font-size:16px;border:1px solid #bbb;border-radius:6px}button{margin-top:16px;padding:12px 20px;font-size:16px;background:#14505a;color:#fff;border:0;border-radius:6px;cursor:pointer}.out{margin-top:20px;padding:16px;background:#fff;border:1px solid #ddd;border-radius:8px}.cta{margin-top:24px;padding:16px;background:#e8f3f1;border-radius:8px}.cta a{color:#14505a;font-weight:700}small{color:#666}</style></head><body>
+<header><a href="index.html">Gamalize</a> / Free calculators</header>
+<main><h1>Unit Converter</h1>
+<p>Convert length, weight and temperature instantly. Pick a type, choose the units, type a number. <small>محول وحدات مجاني: الطول والوزن ودرجة الحرارة فورًا في المتصفح.</small></p>
+<label>Type</label><select id="cat" onchange="units()"><option value="len">Length</option><option value="wt">Weight</option><option value="tmp">Temperature</option></select>
+<label>From</label><select id="from"></select>
+<label>To</label><select id="to"></select>
+<label>Value</label><input id="v" type="number" step="any" value="1">
+<button onclick="calc()">Convert</button>
+<div class="out" id="out">Result appears here.</div>
+<div class="cta"><p><b>Need spreadsheets that do the work?</b> See the Excel tools and printable packs on <a href="https://gamalize.gumroad.com">Gamalize on Gumroad</a>.</p></div>
+<h2>How it works</h2><p>Length and weight convert through a base unit (meters and kilograms): the value is multiplied by the from-unit factor, then divided by the to-unit factor. Temperature uses the standard formulas between Celsius, Fahrenheit and Kelvin. Results are rounded to 6 decimal places.</p>
+<footer><small>Created with AI assistance, edited and finished by Gamalize. General information only, no warranty.</small></footer>
+<script>
+var U={len:[["Meter",1],["Kilometer",1000],["Centimeter",0.01],["Millimeter",0.001],["Mile",1609.344],["Yard",0.9144],["Foot",0.3048],["Inch",0.0254]],
+wt:[["Kilogram",1],["Gram",0.001],["Pound",0.45359237],["Ounce",0.028349523125],["Ton (metric)",1000]],
+tmp:[["Celsius","c"],["Fahrenheit","f"],["Kelvin","k"]]};
+function units(){var c=cat.value,o='';U[c].forEach(function(u){o+='<option value="'+u[1]+'">'+u[0]+'</option>'});from.innerHTML=o;to.innerHTML=o;to.selectedIndex=1}
+function tC(v,f){return f=='c'?v:f=='f'?(v-32)*5/9:v-273.15}
+function fC(c,t){return t=='c'?c:t=='f'?c*9/5+32:c+273.15}
+function calc(){var V=parseFloat(v.value);if(isNaN(V)){out.textContent='Enter a number.';return}
+if(cat.value=='tmp'){var r=fC(tC(V,from.value),to.value)}else{var r=V*parseFloat(from.value)/parseFloat(to.value)}
+var rn=Math.round(r*1e6)/1e6;out.innerHTML='<b>'+V+' '+from.options[from.selectedIndex].text+' = '+rn+' '+to.options[to.selectedIndex].text+'</b>'}
+units()</script>
+</body></html>
