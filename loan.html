@@ -15,11 +15,11 @@
 <footer><small>Created with AI assistance, edited and finished by Gamalize. General information only, no warranty.</small></footer>
 <script>function fmt(x,c){return x.toLocaleString('en-US',{maximumFractionDigits:0})+' '+c}
 function pay(P,i,n){return i===0?P/n:P*i/(1-Math.pow(1+i,-n))}
-function calc(){var P=parseFloat(p.value),rate=parseFloat(r.value),n=parseInt(n.value,10),c=document.getElementById('cur').value;
-if(!(P>0&&n>0)||!(rate>=0)){out.textContent='Enter a positive amount and term, and a rate of zero or more.';return}
-var i=rate/100/12,m=pay(P,i,n),tot=m*n,intr=tot-P;
-out.innerHTML='<b>Monthly payment:</b> '+fmt(m,c)+'<br><b>Number of payments:</b> '+n+'<br><b>Total interest:</b> '+fmt(intr,c)+'<br><b>Total paid:</b> '+fmt(tot,c)+'<br><b>Interest as a share of the loan:</b> '+(intr/P*100).toFixed(1)+'%';
+function calc(){var amt=parseFloat(document.getElementById('p').value),rate=parseFloat(document.getElementById('r').value),months=parseInt(document.getElementById('n').value,10),c=document.getElementById('cur').value,out=document.getElementById('out'),cmp=document.getElementById('cmp');
+if(!(amt>0&&months>0)||!(rate>=0)){out.textContent='Enter a positive amount and term, and a rate of zero or more.';return}
+var i=rate/100/12,m=pay(amt,i,months),tot=m*months,intr=tot-amt;
+out.innerHTML='<b>Monthly payment:</b> '+fmt(m,c)+'<br><b>Number of payments:</b> '+months+'<br><b>Total interest:</b> '+fmt(intr,c)+'<br><b>Total paid:</b> '+fmt(tot,c)+'<br><b>Interest as a share of the loan:</b> '+(intr/amt*100).toFixed(1)+'%';
 var terms=[12,24,36,48,60,84,120],h='<table><tr><th>Term</th><th>Monthly</th><th>Total interest</th></tr>';
-for(var k=0;k<terms.length;k++){var t=terms[k],mm=pay(P,i,t);h+='<tr><td>'+t+' months</td><td>'+fmt(mm,c)+'</td><td>'+fmt(mm*t-P,c)+'</td></tr>'}
+for(var k=0;k<terms.length;k++){var t=terms[k],mm=pay(amt,i,t);h+='<tr><td>'+t+' months</td><td>'+fmt(mm,c)+'</td><td>'+fmt(mm*t-amt,c)+'</td></tr>'}
 cmp.innerHTML=h+'</table><p><small>Same amount and rate, different terms.</small></p>'}
 calc()</script></body></html>
