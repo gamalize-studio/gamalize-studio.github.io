@@ -1,1 +1,32 @@
-
+<!doctype html><html lang="en"><head><script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-2871664341936324" crossorigin="anonymous"></script><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Percentage Calculator: What is X% of Y, Percent Change and Discount - Gamalize</title><meta name="description" content="Free percentage calculator. Find X% of a number, what percent one number is of another, percent increase or decrease, and the price after a discount. No signup."><link rel="canonical" href="https://gamalize-studio.github.io/percentage-calculator.html"><script type="application/ld+json">{"@context": "https://schema.org", "@type": "SoftwareApplication", "name": "Percentage Calculator", "applicationCategory": "UtilitiesApplication", "operatingSystem": "Any (web browser)", "offers": {"@type": "Offer", "price": "0", "priceCurrency": "USD"}, "url": "https://gamalize-studio.github.io/percentage-calculator.html"}</script><style>*{box-sizing:border-box}body{margin:0;font-family:system-ui,Segoe UI,Arial,sans-serif;color:#222;background:#fafafa;line-height:1.5}header,main,footer{max-width:720px;margin:0 auto;padding:16px}header a{color:#14505a;text-decoration:none;font-weight:700}label{display:block;margin:12px 0 4px;font-weight:600}input,select{width:100%;padding:10px;font-size:16px;border:1px solid #bbb;border-radius:6px}button{margin-top:16px;padding:12px 20px;font-size:16px;background:#14505a;color:#fff;border:0;border-radius:6px;cursor:pointer}.out{margin-top:20px;padding:16px;background:#fff;border:1px solid #ddd;border-radius:8px}table{width:100%;border-collapse:collapse;margin-top:12px}th,td{padding:8px;border-bottom:1px solid #e2e2e2;text-align:right}th:first-child,td:first-child{text-align:left}.cta{margin-top:24px;padding:16px;background:#e8f3f1;border-radius:8px}.cta a{color:#14505a;font-weight:700}small{color:#666}</style></head><body>
+<header><a href="index.html">Gamalize</a> / Free calculators</header>
+<main><h1>Percentage Calculator</h1>
+<p>Four calculators in one: percent of a number, one number as a percent of another, percent change, and the price after a discount. Results update as you type.</p>
+<h2>What is X% of Y?</h2>
+<label>Percentage (%)</label><input id="a1" type="number" step="any" value="15">
+<label>Of number</label><input id="b1" type="number" step="any" value="200">
+<div class="out" id="o1"></div>
+<h2>X is what percent of Y?</h2>
+<label>X</label><input id="a2" type="number" step="any" value="30">
+<label>Y</label><input id="b2" type="number" step="any" value="120">
+<div class="out" id="o2"></div>
+<h2>Percentage change from X to Y</h2>
+<label>From (old value)</label><input id="a3" type="number" step="any" value="80">
+<label>To (new value)</label><input id="b3" type="number" step="any" value="100">
+<div class="out" id="o3"></div>
+<h2>Discount: price after % off</h2>
+<label>Original price</label><input id="a4" type="number" step="any" value="1000">
+<label>Discount (%)</label><input id="b4" type="number" step="any" value="25">
+<div class="out" id="o4"></div>
+<div class="cta"><p><b>Free tools:</b> <a href="vat-calculator.html">VAT calculator</a> &middot; <a href="compound-interest-calculator.html">Compound interest calculator</a> &middot; <a href="loan.html">Loan calculator</a> &middot; <a href="debt-payoff.html">Debt payoff calculator</a> &middot; <a href="unit-converter.html">Unit converter</a></p><p>Need spreadsheets that do the work? See the Excel tools on <a href="https://gamalize.gumroad.com">Gamalize on Gumroad</a>.</p></div>
+<h2>How it works</h2><p>Percent of a number = number x percentage / 100. X as a percent of Y = X / Y x 100. Percent change = (new - old) / |old| x 100. Price after a discount = price x (1 - discount / 100). For example, 25% off 1,000 is 1,000 x 0.75 = 750.</p>
+<p dir="rtl" lang="ar">حاسبة النسبة المئوية: احسب نسبة من رقم، وكم نسبة رقم من رقم آخر، ونسبة الزيادة أو النقص، والسعر بعد الخصم. مجانية بدون تسجيل.</p></main>
+<footer><small>Created with AI assistance, edited and finished by Gamalize. General information only, no warranty. Free, no signup.</small></footer>
+<script>function n(id){return parseFloat(document.getElementById(id).value)}
+function f(x){return (Math.round(x*100)/100).toLocaleString('en-US',{maximumFractionDigits:2})}
+function g(id,h){document.getElementById(id).innerHTML=h}
+function calc(){var a=n('a1'),b=n('b1');g('o1',isNaN(a)||isNaN(b)?'Enter both numbers.':'<b>'+f(a)+'% of '+f(b)+' = '+f(a*b/100)+'</b>');
+a=n('a2');b=n('b2');g('o2',isNaN(a)||isNaN(b)||b===0?'Enter X and a non-zero Y.':'<b>'+f(a)+' is '+f(a/b*100)+'% of '+f(b)+'</b>');
+a=n('a3');b=n('b3');g('o3',isNaN(a)||isNaN(b)||a===0?'Enter an old value that is not zero.':'<b>Change: '+f((b-a)/Math.abs(a)*100)+'%</b> ('+(b>=a?'increase':'decrease')+' of '+f(Math.abs(b-a))+')');
+a=n('a4');b=n('b4');g('o4',isNaN(a)||isNaN(b)?'Enter the price and the discount.':'<b>You pay: '+f(a*(1-b/100))+'</b><br>You save: '+f(a*b/100))}
+document.querySelectorAll('input').forEach(function(e){e.addEventListener('input',calc)});calc()</script></body></html>
