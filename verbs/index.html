@@ -1,0 +1,82 @@
+<!doctype html>
+<html dir="rtl" lang="ar">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>صرّف ١٠١ فعل عربي في ثانية — جماليز ستوديو</title>
+<style>
+*{box-sizing:border-box}
+body{margin:0;font-family:"Noto Naskh Arabic","Segoe UI",serif;background:#f6faf8;color:#1c2b28;line-height:1.6}
+.top{background:#0F6B5C;color:#fff;padding:14px 28px;display:flex;justify-content:space-between;align-items:center;flex-wrap:wrap;gap:8px}
+.top .brand{font-family:"Noto Kufi Arabic",sans-serif;font-weight:700;font-size:15px}
+.top .nav{font-size:12px;opacity:.85}
+.wrap{max-width:940px;margin:0 auto;padding:32px 22px 60px}
+h1{font-family:"Noto Kufi Arabic",sans-serif;font-size:26px;color:#0F6B5C;margin:0 0 8px}
+.sub{font-size:14px;color:#4b635f;margin:0 0 24px}
+.card{background:#fff;border:1px solid #dbe7e3;border-radius:10px;padding:20px 22px;box-shadow:0 2px 8px rgba(15,107,92,.06)}
+.lbl{font-family:"Noto Kufi Arabic",sans-serif;font-size:11px;color:#6d8a85;margin:0 0 6px}
+.row{display:flex;gap:10px;flex-wrap:wrap;margin-bottom:16px}
+.pill{border:1px solid #cfe0db;background:#f3f8f6;border-radius:20px;padding:6px 14px;font-family:inherit;font-size:13px;color:#2b4a45;cursor:pointer}
+.pill.on{background:#0F6B5C;color:#fff;border-color:#0F6B5C}
+.pill.off{opacity:.35}
+select{font-family:"Noto Naskh Arabic","Segoe UI",serif;font-size:17px;line-height:2;padding:10px 14px;border:1px solid #cfe0db;border-radius:8px;background:#fff;color:#1c2b28;max-width:100%}
+.out{margin-top:4px;background:#0F6B5C;color:#fff;border-radius:10px;padding:22px 24px;display:flex;justify-content:space-between;align-items:center;gap:18px;flex-wrap:wrap}
+.out .big{font-family:"Noto Kufi Arabic",sans-serif;font-size:38px;font-weight:700;line-height:1.4}
+.out .meta{font-size:12px;opacity:.9;line-height:1.9;min-width:130px}
+.small{font-size:11px;opacity:.8;margin-bottom:2px}
+#note{color:#8a4b00;font-size:12px;margin-top:8px;min-height:18px}
+.cta{display:flex;gap:12px;align-items:center;margin-top:24px;flex-wrap:wrap}
+.btn{display:inline-block;background:#C9A227;color:#1c2b28;font-family:"Noto Kufi Arabic",sans-serif;font-weight:700;font-size:14px;padding:12px 20px;border-radius:8px;text-decoration:none;border:0}
+.btn[disabled]{opacity:.45;cursor:not-allowed}
+.btn2{display:inline-block;border:1px solid #0F6B5C;color:#0F6B5C;font-family:"Noto Kufi Arabic",sans-serif;font-size:14px;padding:11px 18px;border-radius:8px;text-decoration:none;background:#fff}
+.copy{border:1px solid #cfe0db;background:#fff;color:#0F6B5C;border-radius:8px;padding:6px 12px;font-family:inherit;font-size:12px;cursor:pointer}
+.note{font-size:12px;color:#6d8a85;margin-top:10px}
+.foot{margin-top:28px;font-size:11px;color:#8aa19c;border-top:1px solid #e0e9e6;padding-top:12px;line-height:1.9}
+</style>
+</head>
+<body>
+<div class="top"><span class="brand">جماليز ستوديو</span><span class="nav">الأدوات &nbsp;|&nbsp; الملفات</span></div>
+<div class="wrap">
+<h1>صرّف ١٠١ فعل عربي في ثانية</h1>
+<p class="sub">اختر الفعل، ثم الضمير والزمن، وخُذ الصيغة كاملة بالحركات. مجانًا، بلا تسجيل.</p>
+
+<div class="card">
+  <p class="lbl">الفعل</p>
+  <div class="row">
+    <select id="verb" aria-label="الفعل"><option value="1">1 · كَتَبَ — to write</option></select>
+  </div>
+  <p class="lbl">الزمن</p>
+  <div class="row" id="tenses">
+    <button type="button" class="pill on" data-tense="past">الماضي</button>
+    <button type="button" class="pill" data-tense="present">المضارع</button>
+    <button type="button" class="pill" data-tense="imperative">الأمر</button>
+  </div>
+  <p class="lbl">الضمير</p>
+  <div class="row" id="persons"></div>
+
+  <div class="out">
+    <div>
+      <div class="small" id="label">الماضي — أَنَا</div>
+      <div class="big" id="out">كَتَبْتُ</div>
+    </div>
+    <div class="meta" id="meta"></div>
+    <button type="button" class="copy" id="copy">انسخ</button>
+  </div>
+  <p id="note"></p>
+</div>
+
+<div class="cta">
+  <a class="btn" href="Arabic_Verb_Trainer_Free_Sample.pdf">حمّل العيّنة المجانية — ٨ صفحات</a>
+  <a class="btn" href="https://gamalize.gumroad.com/l/arabic-verb-trainer">الملف الكامل: ١٠١ فعل — ١٦ دولارًا</a>
+</div>
+<p class="note">العيّنة تعطيك فعلين كاملين وتدريبًا مع مفتاحه. الملف الكامل يضم ٣١٠٠+ صيغة متحقَّق منها و٢٠٠ تدريب.</p>
+
+<div class="foot">
+كل صيغة في هذه الأداة قُوبلت بجدول تصريف الفعل في Wiktionary، القاموس الحر (en.wiktionary.org)، رخصة CC BY-SA 4.0. الصيغ مُتحقَّق منها لا مولّدة آليًا.
+</div>
+</div>
+<noscript><p style="max-width:940px;margin:0 auto 40px;padding:0 22px;color:#6d8a85">الأداة تحتاج JavaScript. الصيغ كلها موجودة في الملف الكامل.</p></noscript>
+<script src="data.js"></script>
+<script src="app.js"></script>
+</body>
+</html>
