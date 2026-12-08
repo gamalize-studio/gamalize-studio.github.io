@@ -1,0 +1,84 @@
+<!doctype html>
+<html dir="rtl" lang="ar">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>صرّف ١٤٥ فعل مصري في ثانية — جماليز ستوديو</title>
+<meta name="description" content="أداة مجانية: اختار الفعل المصري، بعدين الصيغة والضمير، وخُد الصيغة كاملة مع النطق اللاتيني. ١٤٥ فعلًا و٥٠٧٥ صيغة.">
+<style>
+*{box-sizing:border-box}
+body{margin:0;font-family:"Noto Naskh Arabic","Segoe UI",serif;background:#f6faf8;color:#1c2b28;line-height:1.6}
+.top{background:#0F6B5C;color:#fff;padding:14px 28px;display:flex;justify-content:space-between;align-items:center;flex-wrap:wrap;gap:8px}
+.top .brand{font-family:"Noto Kufi Arabic",sans-serif;font-weight:700;font-size:15px}
+.top .nav{font-size:12px;opacity:.85}
+.top a{color:#fff;text-decoration:none}
+.wrap{max-width:940px;margin:0 auto;padding:32px 22px 60px}
+h1{font-family:"Noto Kufi Arabic",sans-serif;font-size:26px;color:#0F6B5C;margin:0 0 8px}
+.sub{font-size:14px;color:#4b635f;margin:0 0 24px}
+.card{background:#fff;border:1px solid #dbe7e3;border-radius:10px;padding:20px 22px;box-shadow:0 2px 8px rgba(15,107,92,.06)}
+.lbl{font-family:"Noto Kufi Arabic",sans-serif;font-size:11px;color:#6d8a85;margin:0 0 6px}
+.row{display:flex;gap:10px;flex-wrap:wrap;margin-bottom:16px}
+.pill{border:1px solid #cfe0db;background:#f3f8f6;border-radius:20px;padding:6px 14px;font-family:inherit;font-size:14px;color:#2b4a45;cursor:pointer}
+.pill.on{background:#0F6B5C;color:#fff;border-color:#0F6B5C}
+.pill[disabled]{opacity:.35;cursor:not-allowed}
+select{font-family:"Noto Naskh Arabic","Segoe UI",serif;font-size:17px;line-height:2;padding:10px 14px;border:1px solid #cfe0db;border-radius:8px;background:#fff;color:#1c2b28;max-width:100%;width:100%}
+.badge{display:inline-block;font-family:"Noto Kufi Arabic",sans-serif;font-size:11px;padding:2px 9px;border-radius:12px;background:#eef4f2;color:#0F6B5C;margin-inline-start:6px}
+.badge.rare{background:#fdf3e3;color:#8a5a00}
+.out{margin-top:4px;background:#0F6B5C;color:#fff;border-radius:10px;padding:22px 24px;display:flex;justify-content:space-between;align-items:center;gap:18px;flex-wrap:wrap}
+.out .big{font-family:"Noto Kufi Arabic",sans-serif;font-size:38px;font-weight:700;line-height:1.5}
+.out .lat{font-size:15px;opacity:.92;margin-top:2px;letter-spacing:.5px}
+.out .meta{font-size:12px;opacity:.9;line-height:1.9;min-width:130px}
+.small{font-size:11px;opacity:.8;margin-bottom:2px}
+#note{color:#8a4b00;font-size:12px;margin-top:8px;min-height:18px}
+.cta{display:flex;gap:12px;align-items:center;margin-top:24px;flex-wrap:wrap}
+.btn{display:inline-block;background:#C9A227;color:#1c2b28;font-family:"Noto Kufi Arabic",sans-serif;font-weight:700;font-size:14px;padding:12px 20px;border-radius:8px;text-decoration:none;border:0}
+.btn2{display:inline-block;border:1px solid #0F6B5C;color:#0F6B5C;font-family:"Noto Kufi Arabic",sans-serif;font-size:14px;padding:11px 18px;border-radius:8px;text-decoration:none;background:#fff}
+.copy{border:1px solid rgba(255,255,255,.5);background:transparent;color:#fff;border-radius:8px;padding:7px 14px;font-family:inherit;font-size:13px;cursor:pointer}
+.note{font-size:12px;color:#6d8a85;margin-top:10px}
+.foot{margin-top:28px;font-size:11px;color:#8aa19c;border-top:1px solid #e0e9e6;padding-top:12px;line-height:1.9}
+.foot a{color:#0F6B5C}
+</style>
+</head>
+<body>
+<div class="top"><span class="brand">جماليز ستوديو</span><span class="nav"><a href="./">الأدوات</a> &nbsp;|&nbsp; <a href="https://gamalize.gumroad.com/">الملفات</a></span></div>
+<div class="wrap">
+<h1>صرّف ١٤٥ فعل مصري في ثانية</h1>
+<p class="sub">اختار الفعل، بعدين الصيغة والضمير، وخُد الصيغة كاملة مع النطق اللاتيني. مجانًا، من غير تسجيل.</p>
+
+<div class="card">
+  <p class="lbl">الفعل <span id="badge" class="badge"></span></p>
+  <div class="row">
+    <select id="verb" aria-label="الفعل"></select>
+  </div>
+  <p class="lbl">الصيغة</p>
+  <div class="row" id="tenses"></div>
+  <p class="lbl">الضمير</p>
+  <div class="row" id="persons"></div>
+
+  <div class="out">
+    <div>
+      <div class="small" id="label">الماضي — أنا</div>
+      <div class="big" id="out">أبدعت</div>
+      <div class="lat" id="lat">ʔabdaʕt</div>
+    </div>
+    <div class="meta" id="meta"></div>
+    <button type="button" class="copy" id="copy">انسخ</button>
+  </div>
+  <p id="note"></p>
+</div>
+
+<div class="cta">
+  <a class="btn" href="https://gamalize.gumroad.com/l/egyptian-verb-trainer">الملف الكامل — ١٤٥ فعلًا · ١٦ دولارًا</a>
+</div>
+<p class="note">الأداة دي بتعرض ٥٠٧٥ صيغة من الملف. الملف نفسه فيه خانة تصريف بتختار فيها الفعل، واختبار بيتصحح لوحده، وجدول مرجعي تقدر تصفّيه.</p>
+
+<div class="foot">
+الصيغ في الأداة (٥٠٧٥) منقولة من جداول التصريف المصرية في ويكشنري (en.wiktionary.org)، المصدر برخصة <a href="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0</a>. التغييرات: الصيغ اتاخدت من الجداول، والحركات اتفصلت في عمود، والترتيب والشروح من عندنا. جدول الصيغ نفسه مشترك بنفس الرخصة، أما النصوص والتصميم فحقوقنا.
+<br>Gamalize — <a href="https://gamalize.gumroad.com/">gamalize.gumroad.com</a> · Created with AI assistance · أنشئ بمساعدة الذكاء الاصطناعي
+</div>
+</div>
+<noscript><p style="max-width:940px;margin:0 auto 40px;padding:0 22px;color:#6d8a85">الأداة تحتاج JavaScript. الصيغ كلها موجودة في الملف الكامل.</p></noscript>
+<script src="eg-data.js"></script>
+<script src="eg-app.js"></script>
+</body>
+</html>
