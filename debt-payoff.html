@@ -71,5 +71,7 @@
 <script>function calc(){var B=parseFloat(b.value),R=parseFloat(r.value)/100/12,P=parseFloat(p.value)+(parseFloat(x.value)||0);if(!(B>0&&P>0&&R>=0)){out.textContent='Enter a balance and a payment above zero.';return}
 if(P<=B*R){out.innerHTML='<b>This payment never pays off the debt.</b> The monthly interest is '+(B*R).toFixed(2)+'. Pay more than that.';return}
 var m=0,t=0,bal=B;while(bal>0.005&&m<1200){var i=bal*R;t+=i;bal=bal+i-P;m++}
-var y=Math.floor(m/12),mo=m%12;out.innerHTML='<b>Time to pay off:</b> '+m+' months ('+y+' years '+mo+' months)<br><b>Total interest:</b> '+t.toFixed(2)+'<br><b>Total paid:</b> '+(B+t).toFixed(2)}calc()</script>
+var y=Math.floor(m/12),mo=m%12,pl=function(n,u){return n+' '+u+(n===1?'':'s')},span='';
+if(y>0){span=' ('+pl(y,'year')+(mo>0?' '+pl(mo,'month'):'')+')'}
+out.innerHTML='<b>Time to pay off:</b> '+pl(m,'month')+span+'<br><b>Total interest:</b> '+t.toFixed(2)+'<br><b>Total paid:</b> '+(B+t).toFixed(2)}calc()</script>
 </body></html>
